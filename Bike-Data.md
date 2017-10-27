@@ -2,6 +2,7 @@
 
 ## Andreea Pascu MSc Project (2016): *Detecting Trends in Bike Count Data in Edinburgh*
 
+![Heat map of cycle path usage in Edinburgh](https://drive.google.com/open?id=0B1UcThaXTgN7NUUwZ3Q1eWRvZkU)
 ![](https://drive.google.com/open?id=0B1UcThaXTgN7NUUwZ3Q1eWRvZkU)
 
 * [Thesis (PDF)](https://drive.google.com/open?id=0B1UcThaXTgN7UUczTW5NLTFHUnc)
