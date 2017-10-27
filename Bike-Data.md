@@ -1,5 +1,7 @@
 # Bike Counter Data
 
+Data collected via automatic counters in Edinburgh. The bulk of these are installed on off-road cycle paths.
+
 ## Andreea Pascu MSc Project (2016): *Detecting Trends in Bike Count Data in Edinburgh*
 
 ![Heat map of cycle path usage in Edinburgh]()
