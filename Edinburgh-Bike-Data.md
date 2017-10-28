@@ -38,6 +38,10 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 
 * Project code &mdash; available on request
 
+# Strava Metro Data
+
+### Daniel Patterson 2017 (University of Glasgow, MSc in Urban Studies) *Using Crowdsourced Data to Understand the Demand for Cycling on Streets With Varying Levels of Bikeability*
+
 # CEPATS Data
 
 ![CEPATS count locations](https://github.com/edinburghlivinglab/bike-data/blob/master/images/CEPATS-locations.jpg)
