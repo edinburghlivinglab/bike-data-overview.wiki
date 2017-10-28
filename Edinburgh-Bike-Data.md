@@ -1,6 +1,6 @@
 # Bike Counter Data
 
-The data described below is collected via automatic counters in Edinburgh, operated by the City of Edinburgh Council cycle team. The bulk of these counters are installed on off-road cycle paths. The devices themselves are relatively unobtrusive green boxes on poles, like the one illustrated below. 
+The data described below is collected via automatic counters in Edinburgh, operated by the City of Edinburgh Council (CEC) cycle team. The bulk of these counters are installed on off-road cycle paths. The devices themselves are relatively unobtrusive green boxes on poles, like the one illustrated below. 
 
 ![CEC Bike counter from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/bike-counter-mmw.jpg)
 
@@ -9,7 +9,9 @@ By contrast, the "Danish style" counter shown below [is operated by Sustrans](ht
 
 ![SUSTRANS bike display from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/sg-bike-display.jpg)
 
-The two University of Edinburgh MSc projects listed below have explored this data in some detail.
+---
+
+The two University of Edinburgh MSc projects listed below have explored the CEC bike counter data in some detail.
 
 ## Andreea Pascu MSc Project (2016): *Detecting Trends in Bike Count Data in Edinburgh*
 
