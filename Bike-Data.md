@@ -1,6 +1,10 @@
 # Bike Counter Data
 
-Data collected via automatic counters in Edinburgh. The bulk of these are installed on off-road cycle paths.
+This data is collected via automatic counters in Edinburgh. The bulk of these are installed on off-road cycle paths. The counters themselves are relatively unobtrusive boxes on poles, as illustrated here:
+
+![](https://github.com/edinburghlivinglab/bike-data/blob/master/images/IMG_5947.JPG)
+
+The two University of Edinburgh MSc projects listed below have explored this data in some detail.
 
 ## Andreea Pascu MSc Project (2016): *Detecting Trends in Bike Count Data in Edinburgh*
 
@@ -24,3 +28,5 @@ Data collected via automatic counters in Edinburgh. The bulk of these are instal
 * [Sample data set](https://drive.google.com/open?id=0B1UcThaXTgN7MzNIWno4dXhGaDQ) from CEC, Jan-Feb 2017
 
 > The data that we received weekly is in a compressed file. Inside the file, there are 34 spreadsheets generated from 34 counters. Sometimes we get weekly data that only has 31 or 33 files, probably caused by errors at specific counters. Each file contains the weekly data of a counter. All the files are in .xls format with multiple sheets. The first two are the count data of channel 1 and channel 2. The third one is the weekly summary, which contains the average from the two previous sheets. The last one contains graphs that represent the data.
+
+* Project code &mdash; available on request
