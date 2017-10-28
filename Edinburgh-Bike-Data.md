@@ -30,7 +30,8 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 
 ![Screenshot of map showing location of bike counters](https://github.com/edinburghlivinglab/bike-data/blob/master/images/01-map.jpg)
 
-* [Thesis (PDF)](https://drive.google.com/open?id=0B1UcThaXTgN7aHEwSTY4TjRLbDQ)
+* Thesis &mdash; contact me
+<!--[Thesis (PDF)](https://drive.google.com/open?id=0B1UcThaXTgN7aHEwSTY4TjRLbDQ)-->
 
 * [System demo](http://playground.eca.ed.ac.uk/~s1563697/bikecount/) &mdash; NB The home page is meant to display a news feed, but this is currently not working. To view maps and graphs, go to the **Cycle** tab and look at one of the sub-menu items such as http://playground.eca.ed.ac.uk/~s1563697/bikecount/map_summary.php. You need to set the date range to between 2016 and mid-2017. [To-do: figure out the exact start and end dates]
 
@@ -45,6 +46,12 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 The Urban Big Data Centre in Glasgow [hosts anonymised Strava Metro data for Scotland](http://ubdc.ac.uk/data-services/data-catalogue/transport-data/), though you have to request a licence to use the data. 
 
 **Daniel Patterson 2017, University of Glasgow, MSc in Urban Studies (2017)** *Using Crowdsourced Data to Understand the Demand for Cycling on Streets With Varying Levels of Bikeability*
+
+> This study used a mixed effect linear regression model with crowdsourced Strava Metro data to understand how built and natural environment factors impacted cycling in the City of Edinburgh, Scotland. Bikeability was quantified for each road link and included into the model as a predictor. An interaction term was included to understand how air temperature impacts the demand for cycling on streets with varying levels of bikeability. Results suggest that both weather and bikeability play a significant role in the demand for cycling.
+
+* Thesis &mdash; contact me
+
+
 
 # 2011 Census Data
 
