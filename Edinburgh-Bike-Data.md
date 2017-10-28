@@ -52,8 +52,14 @@ The Urban Big Data Centre in Glasgow [hosts anonymised Strava Metro data for Sco
 
 * Visualisation of [commuting to work by bike in Edinburgh](http://commute.datashine.org.uk/cycle.php#zoom=13&lon=-3.2100&lat=55.9400) by [Oliver O'Brien](http://oobrien.com/about-me/)
 
-# CEPATS Data
+# Manual counts
+
+## CEPATS Data
 
 ![CEPATS count locations](https://github.com/edinburghlivinglab/bike-data/blob/master/images/CEPATS-locations.jpg)
 
 The [Central Edinburgh Passenger and Transport Studies (CEPATS) data](http://www.edinburghopendata.info/dataset/central-edinburgh-passenger-and-transport-studies) was collected by the CEC, and is a manual count of all vehicles, including bicycles, that enter and exit a notional 'cordon' around the city on a particular day, for the years 2010&ndash;2013. The data is in Excel format. 
+
+## Spokes Traffic Counts
+
+Spokes carries out [a manual count of traffic on Lothian Road and Forrest Road](http://www.spokes.org.uk/documents/papers-documents/spokes-traffic-counts/) every May and November since 2006.
