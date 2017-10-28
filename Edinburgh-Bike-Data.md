@@ -40,6 +40,6 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 
 # CEPATS Data
 
-![CEPATS count locations](https://github.com/edinburghlivinglab/bike-data/blob/master/data/CEPATS/CEPATS%20locations.pdf)
+![CEPATS count locations](https://github.com/edinburghlivinglab/bike-data/blob/master/images/CEPATS-locations.jpg)
 
 The [Central Edinburgh Passenger and Transport Studies (CEPATS) data](http://www.edinburghopendata.info/dataset/central-edinburgh-passenger-and-transport-studies) was collected by the CEC, and is a manual count of all vehicles, including bicycles, that enter and exit a notional 'cordon' around the city on a particular day, for the years 2010&ndash;2013. The data is in Excel format. 
