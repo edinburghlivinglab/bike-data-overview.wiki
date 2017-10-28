@@ -1,8 +1,10 @@
 # Bike Counter Data
 
-This data is collected via automatic counters in Edinburgh. The bulk of these are installed on off-road cycle paths. The counters themselves are relatively unobtrusive boxes on poles, like the one on the left below. The counter on the right is operated by SUSTRANS rather than City of Edinburgh Council, and the data is not readily available. However, it could in principle be scraped from the website of the Danish operator ITS Teknik, such as [this page for the SUSTRANS counter on Middle Meadow Walk](http://www.bicyclecounter.dk/BicycleCounter/BC_Scotland_BC1.jsp)
+The data described below is collected via automatic counters in Edinburgh, operated by the City of Edinburgh Council cycle team. The bulk of these counters are installed on off-road cycle paths. The devices themselves are relatively unobtrusive green boxes on poles, like the one on the left below. 
+![CEC Bike counter from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/bike-counter-mmw.jpg)
 
-![CEC Bike counter from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/bike-counter-mmw.jpg)![SUSTRANS bike display from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/sg-bike-display.jpg)
+By contrast, the "Danish style" counter shown on the right [is operated by Sustrans](https://www.sustrans.org.uk/news/danish-style-cycle-counters-first-scotland) rather than City of Edinburgh Council, and the raw data is not readily available. However, it could in principle be scraped from the website of the Danish operator ITS Teknik, such as [this page for the Sustrans counter on Middle Meadow Walk](http://www.bicyclecounter.dk/BicycleCounter/BC_Scotland_BC1.jsp)
+![SUSTRANS bike display from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/sg-bike-display.jpg)
 
 The two University of Edinburgh MSc projects listed below have explored this data in some detail.
 
