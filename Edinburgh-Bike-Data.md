@@ -2,7 +2,7 @@
 
 This data is collected via automatic counters in Edinburgh. The bulk of these are installed on off-road cycle paths. The counters themselves are relatively unobtrusive boxes on poles, as illustrated here:
 
-![](https://github.com/edinburghlivinglab/bike-data/blob/master/images/IMG_5947.JPG)
+![Bike counter from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/bike-counter-mmw.jpg)
 
 The two University of Edinburgh MSc projects listed below have explored this data in some detail.
 
