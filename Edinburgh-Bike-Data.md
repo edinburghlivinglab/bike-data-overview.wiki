@@ -40,7 +40,9 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 
 # Strava Metro Data
 
-### Daniel Patterson 2017 (University of Glasgow, MSc in Urban Studies) *Using Crowdsourced Data to Understand the Demand for Cycling on Streets With Varying Levels of Bikeability*
+The Urban Big Data Centre in Glasgow [hosts anonymised Strava Metro data for Scotland](http://ubdc.ac.uk/data-services/data-catalogue/transport-data/), though you have to request a licence to use the data. 
+
+**Daniel Patterson 2017, University of Glasgow, MSc in Urban Studies (2017)** *Using Crowdsourced Data to Understand the Demand for Cycling on Streets With Varying Levels of Bikeability*
 
 # CEPATS Data
 
