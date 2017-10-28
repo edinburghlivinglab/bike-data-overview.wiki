@@ -1,13 +1,12 @@
 # Bike Counter Data
 
-The data described below is collected via automatic counters in Edinburgh, operated by the City of Edinburgh Council cycle team. The bulk of these counters are installed on off-road cycle paths. The devices themselves are relatively unobtrusive green boxes on poles, like the one on the left below. 
+The data described below is collected via automatic counters in Edinburgh, operated by the City of Edinburgh Council cycle team. The bulk of these counters are installed on off-road cycle paths. The devices themselves are relatively unobtrusive green boxes on poles, like the one illustrated below. 
+
 ![CEC Bike counter from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/bike-counter-mmw.jpg)
 
-<img align="centre" src="https://github.com/edinburghlivinglab/bike-data/blob/master/images/bike-counter-mmw.jpg" alt="">
 
-<img align="centre" src="" alt="">
+By contrast, the "Danish style" counter shown below [is operated by Sustrans](https://www.sustrans.org.uk/news/danish-style-cycle-counters-first-scotland) rather than City of Edinburgh Council, and the raw data is not readily available. However, it could in principle be scraped from the website of the Danish operator ITS Teknik, such as [this page for the Sustrans counter on Middle Meadow Walk](http://www.bicyclecounter.dk/BicycleCounter/BC_Scotland_BC1.jsp).
 
-By contrast, the "Danish style" counter shown on the right [is operated by Sustrans](https://www.sustrans.org.uk/news/danish-style-cycle-counters-first-scotland) rather than City of Edinburgh Council, and the raw data is not readily available. However, it could in principle be scraped from the website of the Danish operator ITS Teknik, such as [this page for the Sustrans counter on Middle Meadow Walk](http://www.bicyclecounter.dk/BicycleCounter/BC_Scotland_BC1.jsp)
 ![SUSTRANS bike display from Middle Meadow Walk](https://github.com/edinburghlivinglab/bike-data/blob/master/images/sg-bike-display.jpg)
 
 The two University of Edinburgh MSc projects listed below have explored this data in some detail.
