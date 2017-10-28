@@ -13,7 +13,7 @@ By contrast, the "Danish style" counter shown below [is operated by Sustrans](ht
 
 The two University of Edinburgh MSc projects listed below have explored the CEC bike counter data in some detail.
 
-### Andreea Pascu MSc Project (2016): *Detecting Trends in Bike Count Data in Edinburgh*
+**Andreea Pascu MSc Project (2016):** *Detecting Trends in Bike Count Data in Edinburgh*
 
 ![Heat map of cycle path usage in Edinburgh](https://github.com/edinburghlivinglab/bike-data/blob/master/images/cycle%20path%20heatmap.jpg)
 
@@ -24,7 +24,9 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 
 * Data (CSV) from Pascu's work published on CEC Open Data Portal: [Bike Counter data set](http://data.edinburghopendata.info/dataset/bike-counter-data-set-cluster)
 
-### Ferdinand Andre Ginting Munthe MSc Project (2017): *Exploring Edinburgh Bike Count Data through Data Visualisation*
+---
+
+**Ferdinand Andre Ginting Munthe MSc Project (2017):** *Exploring Edinburgh Bike Count Data through Data Visualisation*
 
 ![Screenshot of map showing location of bike counters](https://github.com/edinburghlivinglab/bike-data/blob/master/images/01-map.jpg)
 
