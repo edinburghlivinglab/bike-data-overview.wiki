@@ -19,7 +19,7 @@ Data collected via automatic counters in Edinburgh. The bulk of these are instal
 
 * [Thesis (PDF)](https://drive.google.com/open?id=0B1UcThaXTgN7aHEwSTY4TjRLbDQ)
 
-* [System demo](http://playground.eca.ed.ac.uk/~s1563697/bikecount/) &mdash; NB you need to set the date range to between 2016 and mid-2017. [To-do: figure out the exact start and end dates]
+* [System demo](http://playground.eca.ed.ac.uk/~s1563697/bikecount/) &mdash; NB The home page is meant to display a news feed, but this is currently not working. To view maps and graphs, go to the **Cycle** tab and look at one of the sub-menu items such as http://playground.eca.ed.ac.uk/~s1563697/bikecount/map_summary.php. You need to set the date range to between 2016 and mid-2017. [To-do: figure out the exact start and end dates]
 
 * [Sample data set](https://drive.google.com/open?id=0B1UcThaXTgN7MzNIWno4dXhGaDQ) from CEC, Jan-Feb 2017
 
