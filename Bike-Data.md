@@ -4,7 +4,7 @@ Data collected via automatic counters in Edinburgh. The bulk of these are instal
 
 ## Andreea Pascu MSc Project (2016): *Detecting Trends in Bike Count Data in Edinburgh*
 
-![Heat map of cycle path usage in Edinburgh]()
+![Heat map of cycle path usage in Edinburgh](https://github.com/edinburghlivinglab/bike-data/blob/master/images/cycle%20path%20heatmap.jpg)
 
 
 * [Thesis (PDF)](https://drive.google.com/open?id=0B1UcThaXTgN7UUczTW5NLTFHUnc)
