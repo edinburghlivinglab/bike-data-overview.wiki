@@ -39,7 +39,7 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 
 > The data that we received weekly is in a compressed file. Inside the file, there are 34 spreadsheets generated from 34 counters. Sometimes we get weekly data that only has 31 or 33 files, probably caused by errors at specific counters. Each file contains the weekly data of a counter. All the files are in .xls format with multiple sheets. The first two are the count data of channel 1 and channel 2. The third one is the weekly summary, which contains the average from the two previous sheets. The last one contains graphs that represent the data.
 
-* Project code &mdash; available on request
+* Project code &mdash; contact me
 
 # Strava Metro Data
 
