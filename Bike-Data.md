@@ -12,3 +12,13 @@ Data collected via automatic counters in Edinburgh. The bulk of these are instal
 * GitHub repo for code and data: https://github.com/andreeaPascu/BikeCountsInEdinburgh
 
 * Data (CSV) from Pascu's work published on CEC Open Data Portal: [Bike Counter data set](http://data.edinburghopendata.info/dataset/bike-counter-data-set-cluster)
+
+## Ferdinand Andre Ginting Munthe MSc Project (2017): *Exploring Edinburgh Bike Count Data through Data Visualisation*
+
+* [Thesis (PDF)](https://drive.google.com/open?id=0B1UcThaXTgN7aHEwSTY4TjRLbDQ)
+
+* [System demo](http://playground.eca.ed.ac.uk/~s1563697/bikecount/) &mdash; NB you need to set the date range to between 2016 and mid-2017. [To-do: figure out the exact start and end dates]
+
+* [Sample data set](https://drive.google.com/open?id=0B1UcThaXTgN7MzNIWno4dXhGaDQ) from CEC, Jan-Feb 2017
+
+> The data that we received weekly is in a compressed file. Inside the file, there are 34 spreadsheets generated from 34 counters. Sometimes we get weekly data that only has 31 or 33 files, probably caused by errors at specific counters. Each file contains the weekly data of a counter. All the files are in .xls format with multiple sheets. The first two are the count data of channel 1 and channel 2. The third one is the weekly summary, which contains the average from the two previous sheets. The last one contains graphs that represent the data.
