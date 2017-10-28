@@ -46,6 +46,12 @@ The Urban Big Data Centre in Glasgow [hosts anonymised Strava Metro data for Sco
 
 **Daniel Patterson 2017, University of Glasgow, MSc in Urban Studies (2017)** *Using Crowdsourced Data to Understand the Demand for Cycling on Streets With Varying Levels of Bikeability*
 
+# 2011 Census Data
+
+* [Spokes review of Edinburgh cycling data from 2011 Census](http://www.spokes.org.uk/documents/technical-and-research/census-data/)
+
+* Visualisation of [commuting to work by bike in Edinburgh](http://commute.datashine.org.uk/cycle.php#zoom=13&lon=-3.2100&lat=55.9400) by [Oliver O'Brien](http://oobrien.com/about-me/)
+
 # CEPATS Data
 
 ![CEPATS count locations](https://github.com/edinburghlivinglab/bike-data/blob/master/images/CEPATS-locations.jpg)
