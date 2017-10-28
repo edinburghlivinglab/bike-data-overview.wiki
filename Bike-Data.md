@@ -15,6 +15,8 @@ Data collected via automatic counters in Edinburgh. The bulk of these are instal
 
 ## Ferdinand Andre Ginting Munthe MSc Project (2017): *Exploring Edinburgh Bike Count Data through Data Visualisation*
 
+![Screenshot of map showing location of bike counters](https://github.com/edinburghlivinglab/bike-data/blob/master/images/01-map.jpg)
+
 * [Thesis (PDF)](https://drive.google.com/open?id=0B1UcThaXTgN7aHEwSTY4TjRLbDQ)
 
 * [System demo](http://playground.eca.ed.ac.uk/~s1563697/bikecount/) &mdash; NB you need to set the date range to between 2016 and mid-2017. [To-do: figure out the exact start and end dates]
