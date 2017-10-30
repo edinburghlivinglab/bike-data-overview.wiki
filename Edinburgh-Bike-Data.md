@@ -70,3 +70,9 @@ The [Central Edinburgh Passenger and Transport Studies (CEPATS) data](http://www
 ## Spokes Traffic Counts
 
 Spokes carries out [a manual count of traffic on Lothian Road and Forrest Road](http://www.spokes.org.uk/documents/papers-documents/spokes-traffic-counts/) every May and November since 2006.
+
+## OpenStreetMap &mdash; work by Tim Foster
+
+* Example query by which pulls back all cyclepaths and cycle routes from OpenStreetMap: http://overpass-turbo.eu/s/fd6
+* Website (takes 15 seconds to load) which ranks the cycle paths across Scotland and compares them against Amsterdam (using OpenStreetMap + census data): https://opendata.shinyapps.io/shinyapp/
+* Code for website: https://github.com/fozy81/bikr
