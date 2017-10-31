@@ -1,1 +1,1 @@
-Welcome to the bike-data wiki!
+This wiki provides information about bike data and projects which use such data. It is mainly focussed on [[Edinburgh|Edinburgh Bike Data], but there are pointers to projects elsewhere too.
