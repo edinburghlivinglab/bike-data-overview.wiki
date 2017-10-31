@@ -24,6 +24,8 @@ The two University of Edinburgh MSc projects listed below have explored the CEC 
 
 * Data (CSV) from Pascu's work published on CEC Open Data Portal: [Bike Counter data set](http://data.edinburghopendata.info/dataset/bike-counter-data-set-cluster)
 
+* [SQLite Database (183 Mb)](https://drive.google.com/open?id=0B1UcThaXTgN7Y0NRblJlNDBkWTA) of underlying data
+
 * [Webapp demo of online project](https://drive.google.com/file/d/0B40hJsbi5gIsbjhMNkR6MXJFdWs/view)
 
 ---
