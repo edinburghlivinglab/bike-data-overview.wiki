@@ -1,4 +1,4 @@
-# UBDC, Glasgow
+# [UBDC](http://ubdc.ac.uk), Glasgow
 
 The UBDC brings together interdisciplinary expertise of urban social scientists and data scientists from the University of Glasgow and six partner universities of Edinburgh, Bristol, Cambridge, Reading, Sheffield and Illinois-Chicago to address social, economic and environmental challenges facing cities.
 
