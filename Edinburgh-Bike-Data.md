@@ -78,3 +78,11 @@ Spokes carries out [a manual count of traffic on Lothian Road and Forrest Road](
 * Example query by which pulls back all cyclepaths and cycle routes from OpenStreetMap: http://overpass-turbo.eu/s/fd6
 * Website (takes 15 seconds to load) which ranks the cycle paths across Scotland and compares them against Amsterdam (using OpenStreetMap + census data): https://opendata.shinyapps.io/shinyapp/
 * Code for website: https://github.com/fozy81/bikr
+
+## Design for Informatics Student Projects
+
+See http://edinburghlivinglab.org/projects/active-travel-in-inverleith/ for projects carried out in 2014, especially
+
+* Brains on Bikes
+* Rate Your Cycle Routes
+* WayOkay
